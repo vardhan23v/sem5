@@ -1,0 +1,589 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Author" content="acer">
+  <meta name="LastAuthor" content="VENKATESH">
+  <meta name="CreationTime" content="2008-09-20T10:42:00Z">
+  <meta name="ModificationTime" content="2008-09-20T10:42:00Z">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2775.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Arial; min-height: 14.0px}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: right; font: 11.0px Arial}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 7.0px Arial; min-height: 7.0px}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 14.0px Arial}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Arial}
+    p.p6 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 14.0px 'Times New Roman'}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Arial Narrow'; color: #000000}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 11.0px 'Arial Narrow'; color: #000000}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 10.5px Arial}
+    p.p10 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 12.0px Arial}
+    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 11.0px Arial}
+    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; line-height: 17.0px; font: 11.0px Arial; color: #000000}
+    p.p13 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 11.0px Arial; min-height: 12.0px}
+    p.p14 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px Arial}
+    p.p15 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 16.0px; font: 11.0px Arial; color: #000000}
+    p.p16 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px Arial; color: #000000}
+    p.p17 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 17.0px; font: 11.0px Arial; color: #000000}
+    p.p18 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px Arial}
+    p.p19 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: right; font: 11.0px Arial; min-height: 12.0px}
+    p.p20 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 11.0px Arial}
+    p.p21 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: right; font: 11.0px Arial; color: #ff0000; min-height: 12.0px}
+    p.p22 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 11.0px Arial; color: #000000}
+    p.p23 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 11.0px Arial; color: #ff0000; min-height: 12.0px}
+    p.p24 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 11.0px Arial; color: #ff0000; min-height: 12.0px}
+    p.p25 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 11.0px Arial; min-height: 12.0px}
+    p.p26 {margin: 6.0px 0.0px 0.0px 0.0px; font: 11.0px Arial}
+    p.p27 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Arial}
+    p.p28 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Arial; min-height: 14.0px}
+    span.s1 {text-decoration: underline}
+    span.s2 {color: #000000}
+    span.s3 {font: 10.0px Arial}
+    span.Apple-tab-span {white-space:pre}
+    table.t1 {border-collapse: collapse}
+    td.td1 {min-width: 545.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td2 {min-width: 21.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td3 {min-width: 524.1px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td4 {min-width: 21.2px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td5 {min-width: 255.2px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td6 {min-width: 226.4px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td7 {min-width: 21.3px; min-height: 14.9px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td8 {min-width: 21.2px; min-height: 14.9px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td9 {min-width: 255.2px; min-height: 14.9px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td10 {min-width: 226.4px; min-height: 14.9px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td11 {min-width: 24.2px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td12 {min-width: 344.3px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td13 {min-width: 49.6px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td14 {min-width: 35.4px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #bfbfbf #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+    td.td15 {min-width: 34.8px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #000000 #000000 #000000 #000000; padding: 0.0px 5.0px 0.0px 5.0px}
+  </style>
+</head>
+<body>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p1"><b></b><br></p>
+        <p class="p2">USN</p>
+        <p class="p3"><b></b><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p4"><b>NMAM INSTITUTE OF TECHNOLOGY, NITTE<span class="Apple-converted-space"> </span></b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p5"><b><i>Off-Campus Centre of Nitte (Deemed to be University</i></b><i>)</i><i></i></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p6"><b>V Sem B.Tech (CBCS) Mid Semester Examinations - I, September 2024</b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p7"><b>CS1231-1 – INTRODUCTION TO DATA SCIENCE</b><b></b></p>
+        <p class="p8">(For CS)</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p9">Duration: 1 Hour<span class="Apple-converted-space">                          <span class="Apple-tab-span">	</span><span class="Apple-tab-span">	</span><span class="Apple-tab-span">	</span><span class="Apple-tab-span">	</span><span class="Apple-tab-span">	</span><span class="Apple-tab-span">	</span><span class="Apple-tab-span">	</span>              </span>Max. Marks: 20</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td1">
+        <p class="p5"><span class="s1"><b>Part – A: Multiple Choice Questions</b></span> (1*4 = 4 marks)</p>
+        <p class="p10"><i>Note: Answer all </i><b><i>Four</i></b><i> questions in the </i><b><i>Answer Book</i></b><i>. Each question carries equal marks.</i><i></i></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p11"><b>1.</b><b></b></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p12"><b>If you want to maintain the original cell reference when you copy it, you "lock" it by putting a dollar sign ($) before the cell and column references. This cell reference is known as?</b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">A)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p15">Value error</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">B)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p16">Relative reference</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td7">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td8">
+        <p class="p14">C)</p>
+      </td>
+      <td valign="top" class="td9">
+        <p class="p16">Mixed mode</p>
+      </td>
+      <td valign="top" class="td7">
+        <p class="p14">D)</p>
+      </td>
+      <td valign="top" class="td10">
+        <p class="p15">Absolute reference</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p11"><b>2.</b><b></b></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p17"><b>By default, Microsoft Excel for Windows uses the __________ date system.</b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">A)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p14">1900</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">B)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p14">1560</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">C)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p14">1700</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">D)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p14">1990</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p11"><b>3.</b><b></b></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p16"><b>Select the proper formula which will add 6 hours from now.</b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">A)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p15">=NOW()+6</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">B)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p15">=NOW()+6*(1/24)</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">C)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p17">=TODAY()*6*(1/24)</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">D)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p15">=NOW()+6*24</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p11"><b>4.</b><b></b></p>
+      </td>
+      <td valign="top" class="td3">
+        <p class="p16"><b>The range for Column A, Row 2 and Column B, Row 5 can be represented as?</b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">A)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p16">A:B</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">B)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p16">A2:B5</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p13"><b></b><br></p>
+      </td>
+      <td valign="top" class="td4">
+        <p class="p14">C)</p>
+      </td>
+      <td valign="top" class="td5">
+        <p class="p16">B5:A2</p>
+      </td>
+      <td valign="top" class="td2">
+        <p class="p14">D)</p>
+      </td>
+      <td valign="top" class="td6">
+        <p class="p14">2A:5B</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p18"><span class="s1"><b>Part – B: Descriptive Answer Questions</b></span> (2*8 = 16 marks)</p>
+<p class="p11"><i>Note: Answer any </i><b><i>One</i></b><i> full question from </i><b><i>each Unit.</i></b><b><i></i></b></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p19"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p11"><b>Unit – I</b><b></b></p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11"><b>Marks</b><b></b></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11"><b>BT*</b><b></b></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11"><b>CO*</b><b></b></p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11"><b>PO*</b><b></b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p2">1.</p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">a)<span class="Apple-converted-space"> </span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p20">Define data science. Also, explain with examples the different types of data analysis.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">05</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L1</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">1</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p21"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">b)</p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p22"><span class="s2">Assume statistical data in A1 cell as </span><b>10+300+400</b>. Interpret with suitable text functions how will you locate first ‘+’ and second ‘+’ symbol in A1 cell data using excel.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">03</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L2</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">2</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p21"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p23"><br></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p23"><br></p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p24"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p13"><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p2">2.</p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">a)<span class="Apple-converted-space"> </span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p20">Explain the data analysis process from data collection to communication of results.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">05</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L1</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">1</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p21"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">b)</p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p22"><span class="s2">Assume person’s name data in A1 cell as </span><b>Claire Ben</b>. Explain with suitable text functions how to extract <b>first name</b> and <b>last name</b> from data in cell A1 and putting them into different columns in the same worksheet of excel software.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">03</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L2</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">2</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p21"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p23"><br></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p23"><br></p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p24"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p13"><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p19"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p25"><br></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p11"><b>Unit – II</b><b></b></p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p13"><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p2">3.</p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">a)</p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p20">Discuss the different ways of working with conditional formatting in excel with suitable examples.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">05</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L1</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">2</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p19"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">b)<span class="Apple-converted-space"> </span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p20">Show the steps highlighting suitable functions in excel to calculate the gap of years, months and days between the two dates respectively.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">03</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L2</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">1</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p19"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p25"><br></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p25"><br></p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p13"><br></p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p13"><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p2">4.</p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">a)<span class="Apple-converted-space"> </span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p20">Discuss how date and time is handled in excel with suitable examples.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">05</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L1</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">2</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" class="td2">
+        <p class="p19"><br></p>
+      </td>
+      <td valign="top" class="td11">
+        <p class="p20">b) <span class="Apple-converted-space"> </span></p>
+      </td>
+      <td valign="top" class="td12">
+        <p class="p20">Compare relative cell reference with absolute cell reference in excel.</p>
+      </td>
+      <td valign="bottom" class="td13">
+        <p class="p11">03</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">L2</p>
+      </td>
+      <td valign="bottom" class="td14">
+        <p class="p11">1</p>
+      </td>
+      <td valign="bottom" class="td15">
+        <p class="p11">1</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p26">BT* Bloom’s Taxonomy, <span class="Apple-converted-space">    </span>L* Level;<span class="Apple-converted-space"> <span class="Apple-tab-span">	</span>   </span>CO* Course Outcome; <span class="Apple-converted-space">      </span>PO* Program Outcome</p>
+<p class="p13"><br></p>
+<p class="p11">*****************</p>
+<p class="p27"><b></b><span class="s3"><b></b></span><span class="Apple-converted-space"> </span></p>
+<p class="p28"><br></p>
+<p class="p28"><br></p>
+<p class="p1"><br></p>
+</body>
+</html>

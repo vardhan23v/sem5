@@ -35,6 +35,16 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         "name": "Important Topic 6",
         "path": "CNC/important/WhatsApp Image 2026-09-16 at 09.55.36.jpeg",
         "kind": "notes"
+      },
+      {
+        "name": "Important Topic 7 — MSE & SEE Topics (Page 2)",
+        "path": "CNC/important/CNC_Imp_Topics_p2.jpeg",
+        "kind": "notes"
+      },
+      {
+        "name": "Important Topic 8 — MSE 2 Topics",
+        "path": "CNC/important/CNC_Imp_MSE2_Oct2026.jpeg",
+        "kind": "notes"
       }
     ],
     "files": [
@@ -127,6 +137,88 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "question-paper",
         "topic": "Unit 2 MCQs — Ethernet, network layer, IPv4, routing"
+      },
+      {
+        "name": "CNC — SEE Dec 2025 Question Paper.pdf",
+        "path": "CNC/pyqs/COMPUTERNETWORKCOMMUNICATION-2025_copy.pdf",
+        "size": "623 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "End-semester question paper (all units)"
+      },
+      {
+        "name": "CNC — MSE 1 Sep 2025",
+        "path": "CNC/pyqs/CNC_MSE1_Sep2025.jpeg",
+        "size": "112 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper"
+      },
+      {
+        "name": "CNC — MSE 2 Nov 2025 (Page 1)",
+        "path": "CNC/pyqs/CNC_MSE2_Nov2025_p1.jpg",
+        "size": "133 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 1)"
+      },
+      {
+        "name": "CNC — MSE 2 Nov 2025 (Page 2)",
+        "path": "CNC/pyqs/CNC_MSE2_Nov2025_p2.jpg",
+        "size": "75 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 2)"
+      },
+      {
+        "name": "CNC — MSE 1 Sep 2026 (Page 1)",
+        "path": "CNC/pyqs/CNC_MSE1_Sep2026_p1.jpeg",
+        "size": "632 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 1)"
+      },
+      {
+        "name": "CNC — MSE 1 Sep 2026 (Page 2)",
+        "path": "CNC/pyqs/CNC_MSE1_Sep2026_p2.jpeg",
+        "size": "301 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 2)"
+      },
+      {
+        "name": "CNC — MSE 2 Oct 2026 (Page 1)",
+        "path": "CNC/pyqs/CNC_MSE2_Oct2026_p1.jpeg",
+        "size": "504 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 1)"
+      },
+      {
+        "name": "CNC — MSE 2 Oct 2026 (Page 2)",
+        "path": "CNC/pyqs/CNC_MSE2_Oct2026_p2.jpeg",
+        "size": "264 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 2)"
       }
     ]
   },
@@ -153,6 +245,26 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
       {
         "name": "Important Topic 4",
         "path": "OS/important/WhatsApp Image 2026-09-11 at 13.05.24.jpeg",
+        "kind": "notes"
+      },
+      {
+        "name": "Important Topic 5 — MSE 1 Imp Questions",
+        "path": "OS/important/OS_Imp_MSE1_Sep2026.jpeg",
+        "kind": "notes"
+      },
+      {
+        "name": "Important Topic 6 — Memory Management Imp Questions",
+        "path": "OS/important/OS_Imp_Memory_Oct2026.jpeg",
+        "kind": "notes"
+      },
+      {
+        "name": "Important Topic 7 — Sync & Deadlocks Imp Questions",
+        "path": "OS/important/OS_Imp_Sync_Deadlocks_Oct2026.jpeg",
+        "kind": "notes"
+      },
+      {
+        "name": "Important Topic 8 — SEE Important Questions",
+        "path": "OS/important/OS_Imp_SEE_Nov2026.jpeg",
         "kind": "notes"
       }
     ],
@@ -316,6 +428,152 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "question-paper",
         "topic": "Demand paging, page replacement MCQs"
+      },
+      {
+        "name": "OS — Unit 1 Important Questions & Answers.pdf",
+        "path": "OS/Os imp qns and answers.pdf",
+        "size": "6.8 MB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "notes",
+        "topic": "15-page handwritten Unit 1 Q&A"
+      },
+      {
+        "name": "OS — SEE Dec 2025 Question Paper.pdf",
+        "path": "OS/pyqs/OPERATINGSYSTEMS-2025_copy.pdf",
+        "size": "847 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "End-semester question paper (all units)"
+      },
+      {
+        "name": "OS — SEE Dec 2024 Question Paper.pdf",
+        "path": "OS/pyqs/OS_PYQ_2024.pdf",
+        "size": "4.4 MB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "End-semester question paper Dec 2024"
+      },
+      {
+        "name": "OS — VTU PYQs (2018–2021).pdf",
+        "path": "OS/pyqs/pyq_os (1).pdf",
+        "size": "1.2 MB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "Historical VTU ISE/SEE papers (16IS505, 17IS505, 18IS505)"
+      },
+      {
+        "name": "OS — MSE 2 Nov 2025 (Page 1)",
+        "path": "OS/pyqs/OS_MSE2_Nov2025_p1.jpg",
+        "size": "149 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 1)"
+      },
+      {
+        "name": "OS — MSE 2 Nov 2025 (Page 2)",
+        "path": "OS/pyqs/OS_MSE2_Nov2025_p2.jpg",
+        "size": "80 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 2)"
+      },
+      {
+        "name": "OS — MSE 1 Sep 2026 (Page 1)",
+        "path": "OS/pyqs/OS_MSE1_Sep2026_p1.jpeg",
+        "size": "493 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 1)"
+      },
+      {
+        "name": "OS — MSE 1 Sep 2026 (Page 2)",
+        "path": "OS/pyqs/OS_MSE1_Sep2026_p2.jpeg",
+        "size": "528 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 2)"
+      },
+      {
+        "name": "OS — MSE 2 Nov 2026 (Page 1)",
+        "path": "OS/pyqs/OS_MSE2_Nov2026_p1.jpeg",
+        "size": "504 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 1)"
+      },
+      {
+        "name": "OS — MSE 2 Nov 2026 (Page 2)",
+        "path": "OS/pyqs/OS_MSE2_Nov2026_p2.jpeg",
+        "size": "291 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 2)"
+      },
+      {
+        "name": "OS — Summer SEE Jul 2026 (Page 1)",
+        "path": "OS/pyqs/OS_Summer_SEE_Jul2026_p1.jpeg",
+        "size": "102 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "Summer SEE Jul 2026 (page 1)"
+      },
+      {
+        "name": "OS — Summer SEE Jul 2026 (Page 2)",
+        "path": "OS/pyqs/OS_Summer_SEE_Jul2026_p2.jpeg",
+        "size": "79 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "Summer SEE Jul 2026 (page 2)"
+      },
+      {
+        "name": "OS — Summer SEE Jul 2026 (Page 3)",
+        "path": "OS/pyqs/OS_Summer_SEE_Jul2026_p3.jpeg",
+        "size": "135 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "Summer SEE Jul 2026 (page 3)"
       }
     ]
   },
@@ -507,6 +765,90 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "question-paper",
         "topic": "Automata, regular languages, grammars, PDA, Turing machines"
+      },
+      {
+        "name": "TOC — SEE Dec 2025 Question Paper.pdf",
+        "path": "TOC/pyqs/toc .pdf",
+        "size": "801 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "End-semester question paper (all units)"
+      },
+      {
+        "name": "TOC — SEE Dec 2024 Question Paper.pdf",
+        "path": "TOC/pyqs/TOC_PYQ_2024.pdf",
+        "size": "4.1 MB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "End-semester question paper Dec 2024"
+      },
+      {
+        "name": "TOC — MSE 2 Nov 2025 (Page 1)",
+        "path": "TOC/pyqs/TOC_MSE2_Nov2025_p1.jpg",
+        "size": "112 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 1)"
+      },
+      {
+        "name": "TOC — MSE 2 Nov 2025 (Page 2)",
+        "path": "TOC/pyqs/TOC_MSE2_Nov2025_p2.jpg",
+        "size": "102 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 2)"
+      },
+      {
+        "name": "TOC — MSE 1 Sep 2026 (Page 1)",
+        "path": "TOC/pyqs/TOC_MSE1_Sep2026_p1.jpeg",
+        "size": "397 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 1)"
+      },
+      {
+        "name": "TOC — MSE 1 Sep 2026 (Page 2)",
+        "path": "TOC/pyqs/TOC_MSE1_Sep2026_p2.jpeg",
+        "size": "244 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 2)"
+      },
+      {
+        "name": "TOC — MSE 2 Nov 2026 (Page 1)",
+        "path": "TOC/pyqs/TOC_MSE2_Nov2026_p1.jpeg",
+        "size": "570 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 1)"
+      },
+      {
+        "name": "TOC — MSE 2 Nov 2026 (Page 2)",
+        "path": "TOC/pyqs/TOC_MSE2_Nov2026_p2.jpeg",
+        "size": "432 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper (page 2)"
       }
     ]
   },
@@ -628,6 +970,109 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "notes",
         "topic": "Types, process, cleaning, sorting and filtering"
+      },
+      {
+        "name": "IDS — SEE Dec 2025 Question Paper.pdf",
+        "path": "Data Science/pyqs/INTRODUCTIONTODATASCIENCE-2025_copy.pdf",
+        "size": "711 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "End-semester question paper (Excel + R)"
+      },
+      {
+        "name": "IDS — MSE 1 Scheme & Solution (2025).pdf",
+        "path": "Data Science/pyqs/IDS-MSE-1 _Scheme & Solution.pdf",
+        "size": "378 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Official MSE 1 marking scheme & solutions"
+      },
+      {
+        "name": "IDS — MSE 1 Sep 2024 (HTML)",
+        "path": "Data Science/pyqs/IDS_MSE1_Sep2024.html",
+        "size": "22 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper Sep 2024"
+      },
+      {
+        "name": "IDS — MSE 1 Jun 2025 (HTML)",
+        "path": "Data Science/pyqs/IDS_MSE1_Jun2025.html",
+        "size": "15 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Summer MSE 1 question paper Jun 2025"
+      },
+      {
+        "name": "IDS — MSE 2 Oct 2024 Question Paper.pdf",
+        "path": "Data Science/pyqs/CS1231-1 IDS Elective MSE 2.pdf",
+        "size": "213 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper Oct 2024"
+      },
+      {
+        "name": "IDS — MSE 3 Nov 2024 Question Paper.pdf",
+        "path": "Data Science/pyqs/CS1231-1 IDS Elective MSE 3 QP.pdf",
+        "size": "286 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 3 question paper Nov 2024"
+      },
+      {
+        "name": "IDS — MSE 2 Nov 2025 Question Paper.pdf",
+        "path": "Data Science/pyqs/CS1231-1 IDS V sem MSE 2.pdf",
+        "size": "213 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper Nov 2025"
+      },
+      {
+        "name": "IDS — MSE 1 Sep 2026 (Page 1)",
+        "path": "Data Science/pyqs/IDS_MSE1_Sep2026_p1.jpeg",
+        "size": "532 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 1)"
+      },
+      {
+        "name": "IDS — MSE 1 Sep 2026 (Page 2)",
+        "path": "Data Science/pyqs/IDS_MSE1_Sep2026_p2.jpeg",
+        "size": "394 KB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 1 question paper (page 2)"
+      },
+      {
+        "name": "IDS — MSE 2 Oct 2026",
+        "path": "Data Science/pyqs/IDS_MSE2_Oct2026.jpeg",
+        "size": "556 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "question-paper",
+        "topic": "Mid-semester 2 question paper Oct 2026"
       }
     ]
   },
@@ -752,6 +1197,49 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "lab-manual",
         "topic": "CS3603-1 Java and Spring Framework lab"
+      }
+    ]
+  },
+  {
+    "name": "Exam Guides",
+    "fullName": "Semester Exam Guides & Question Bank",
+    "color": "#06b6d4",
+    "files": [
+      {
+        "name": "Semester Master Study Guide.pdf",
+        "path": "Exam Guides/SEMESTER_MASTER_STUDY_GUIDE.pdf",
+        "size": "165 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Priority-ranked study guide across OS, CNC, TOC & IDS"
+      },
+      {
+        "name": "Semester Complete Question Bank.pdf",
+        "path": "Exam Guides/SEMESTER_COMPLETE_QUESTION_BANK.pdf",
+        "size": "115 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "154 extracted PYQ & faculty questions with repetition counts"
+      },
+      {
+        "name": "Semester Preparation Tracker.pdf",
+        "path": "Exam Guides/SEMESTER_PREPARATION_TRACKER.pdf",
+        "size": "94 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "206-item unit-wise preparation checklist"
       }
     ]
   }
