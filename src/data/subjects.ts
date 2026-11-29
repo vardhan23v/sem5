@@ -1240,6 +1240,18 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "notes",
         "topic": "206-item unit-wise preparation checklist"
+      },
+      {
+        "name": "Exam Master Guide (Concise).pdf",
+        "path": "Exam Guides/EXAM_MASTER_GUIDE_CONCISE.pdf",
+        "size": "164 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Concise ranked questions, unit priorities & conflict resolution across OS, CNC, TOC & IDS"
       }
     ]
   }
