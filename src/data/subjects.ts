@@ -1252,6 +1252,18 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "notes",
         "topic": "Concise ranked questions, unit priorities & conflict resolution across OS, CNC, TOC & IDS"
+      },
+      {
+        "name": "Exam Master Guide (Updated & Revalidated).pdf",
+        "path": "Exam Guides/EXAM_MASTER.pdf",
+        "size": "210 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Revalidated 05 Dec 2026 master guide incorporating 2020–2023 institutional PYQs"
       }
     ]
   }
