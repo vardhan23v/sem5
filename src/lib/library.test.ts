@@ -15,13 +15,13 @@ import { UNITS } from '../data/units';
 
 describe('library index', () => {
   it('indexes every resource exactly once', () => {
-    expect(library.totalResources).toBe(124);
-    expect(library.totalFiles).toBe(106);
+    expect(library.totalResources).toBe(131);
+    expect(library.totalFiles).toBe(113);
     expect(library.totalImportant).toBe(18);
-    expect(ALL_RESOURCES).toHaveLength(124);
+    expect(ALL_RESOURCES).toHaveLength(131);
 
-    expect(new Set(ALL_RESOURCES.map((resource) => resource.path)).size).toBe(124);
-    expect(new Set(ALL_RESOURCES.map((resource) => resource.id)).size).toBe(124);
+    expect(new Set(ALL_RESOURCES.map((resource) => resource.path)).size).toBe(131);
+    expect(new Set(ALL_RESOURCES.map((resource) => resource.id)).size).toBe(131);
   });
 
   it('keeps the ten subjects', () => {
@@ -55,9 +55,9 @@ describe('library index', () => {
     expect(UNITS).not.toContain('Unit 4');
 
     expect(UNIT_SUMMARIES.map((summary) => [summary.unit, summary.resourceCount])).toEqual([
-      ['Unit 1', 63],
-      ['Unit 2', 48],
-      ['Unit 3', 26],
+      ['Unit 1', 68],
+      ['Unit 2', 51],
+      ['Unit 3', 29],
       ['Lab Manuals', 5],
     ]);
 

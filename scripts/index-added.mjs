@@ -18,6 +18,12 @@
  * the library until it is committed. Tracked files in a shallow clone keep
  * their previously generated date instead of inheriting a checkout time.
  *
+ * Shallow clones need special care: `git log` cannot see past the root of the
+ * visible history, so the root commit looks like it added every older file at
+ * once. When the clone is shallow, an existing date is therefore trusted over
+ * the Git answer, and only paths that have no date yet are derived. CI checks
+ * out with `fetch-depth: 0`, which avoids the problem entirely.
+ *
  * Run automatically before `dev`, `test` and `build`. In CI the checkout must
  * use `fetch-depth: 0`, otherwise only the latest commit is visible.
  */
@@ -99,6 +105,9 @@ const tracked = new Set(
     .filter(Boolean),
 );
 
+/** True when history is truncated, so old additions look like the root commit. */
+const isShallow = runGit(['rev-parse', '--is-shallow-repository']).trim() === 'true';
+
 const dates = {};
 const missing = [];
 const provisional = [];
@@ -109,7 +118,12 @@ for (const relativePath of paths) {
   const fallback = fileCreatedAt(relativePath);
 
   let date = gitDate;
-  if (!date && !isTracked(relativePath, tracked) && fallback) {
+  if (isShallow && previous[relativePath]) {
+    // The visible root commit would date every old file to itself; keep what
+    // an earlier full-history run already worked out.
+    date = previous[relativePath];
+    retained.push(relativePath);
+  } else if (!date && !isTracked(relativePath, tracked) && fallback) {
     date = fallback;
     provisional.push(relativePath);
   }
@@ -141,6 +155,12 @@ if (provisional.length > 0) {
     `[index-added] ${provisional.length} uncommitted resource(s) use their file creation time until committed:`,
   );
   for (const relativePath of provisional) console.log(`  - ${relativePath}`);
+}
+
+if (isShallow && retained.length > 0) {
+  console.warn(
+    `[index-added] Shallow clone: kept ${retained.length} existing date(s) instead of re-deriving them from truncated history. Run \`git fetch --unshallow\` to rebuild them from real history.`,
+  );
 }
 
 if (retained.length > 0) {
