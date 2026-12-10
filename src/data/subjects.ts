@@ -79,6 +79,28 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         "topic": "Routing Algorithms · Dijkstra · Distance Vector · Link State · Traffic Shaping"
       },
       {
+        "name": "CNC — All-in-One Semester Notes.pdf",
+        "path": "CNC/CNC_All_In_One_Notes.pdf",
+        "size": "11.4 MB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Full SEE notes, Units I–III — model answers mapped to past & important questions, with figures and worked numericals"
+      },
+      {
+        "name": "CNC Unit 3.pdf",
+        "path": "CNC/CNC UNIT 3.pdf",
+        "size": "11.0 MB",
+        "units": [
+          "Unit 3"
+        ],
+        "kind": "pdf",
+        "topic": "Unit 3 — Transport Layer · UDP · TCP · Application Layer (HTTP, FTP, Email, DNS) · TELNET & SSH"
+      },
+      {
         "name": "CNC Problems.pdf",
         "path": "CNC/CNC PROBLEMS.pdf",
         "size": "6.5 MB",
