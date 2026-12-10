@@ -79,6 +79,46 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         "topic": "Routing Algorithms · Dijkstra · Distance Vector · Link State · Traffic Shaping"
       },
       {
+        "name": "Unit 1 — Master Notes.pdf",
+        "path": "CNC_Unit1_Master_Notes.md.pdf",
+        "size": "30.5 MB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "notes",
+        "topic": "Introduction · Physical Layer · Switching · Data-Link Layer — definition → explanation → diagram format with Exam Line boxes"
+      },
+      {
+        "name": "Unit 2 — Master Notes.pdf",
+        "path": "CNC_Unit2_Master_Notes.pdf",
+        "size": "977 KB",
+        "units": [
+          "Unit 2"
+        ],
+        "kind": "notes",
+        "topic": "Data-Link (contd.) · Network Layer · Routing · Congestion · QoS · Internetworking — with syllabus block and textbook mapping"
+      },
+      {
+        "name": "Unit 1 — Ch 1 Introduction Notes.pdf",
+        "path": "CNC_Unit1_chap1_notes_1280a986cd4d8288c030d0522852e141.pdf",
+        "size": "1.3 MB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "notes",
+        "topic": "Chapter 1 — data communications, data flow, networks, topologies, OSI model"
+      },
+      {
+        "name": "Unit 1 — Ch 2 Physical Layer Notes.pdf",
+        "path": "CNC_Unit1_chap2_notes_e284027d747ceec1920a01892f2cb097.pdf",
+        "size": "1.7 MB",
+        "units": [
+          "Unit 1"
+        ],
+        "kind": "notes",
+        "topic": "Chapter 2 — analog & digital signals, transmission impairment, performance, line coding"
+      },
+      {
         "name": "CNC — All-in-One Semester Notes.pdf",
         "path": "CNC/CNC_All_In_One_Notes.pdf",
         "size": "11.4 MB",
@@ -460,6 +500,18 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         ],
         "kind": "notes",
         "topic": "15-page handwritten Unit 1 Q&A"
+      },
+      {
+        "name": "OS — Imp Questions (handwritten, 2 pages).pdf",
+        "path": "unit2_cnc(imp) .pdf",
+        "size": "208 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Handwritten list — process sync, critical section, semaphores, monitors, deadlocks, memory, paging"
       },
       {
         "name": "OS — SEE Dec 2025 Question Paper.pdf",
