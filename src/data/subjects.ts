@@ -201,6 +201,18 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         "topic": "Unit 2 MCQs — Ethernet, network layer, IPv4, routing"
       },
       {
+        "name": "CNC — All-in-One MCQ Bank.pdf",
+        "path": "CNC/mcqs/CNC_All_In_One_MCQ_Bank.pdf",
+        "size": "847 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "All-units MCQs with answers — Unit 1 basics & physical layer, Unit 2 network layer & routing, Unit 3 transport & application layer"
+      },
+      {
         "name": "CNC — SEE Dec 2025 Question Paper.pdf",
         "path": "CNC/pyqs/COMPUTERNETWORKCOMMUNICATION-2025_copy.pdf",
         "size": "623 KB",
