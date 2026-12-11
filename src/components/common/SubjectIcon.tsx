@@ -9,6 +9,7 @@ import {
   Globe,
   Heart,
   Presentation,
+  Scale,
   Users,
 } from 'lucide-react';
 
@@ -21,6 +22,7 @@ const ICONS: Record<string, React.ComponentType<{ size?: number | string; stroke
   ESD: Briefcase,
   SCR: Users,
   PPTs: Presentation,
+  IPR: Scale,
   'Lab Manuals': FlaskConical,
 };
 

@@ -1230,6 +1230,37 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
     ]
   },
   {
+    "name": "IPR",
+    "fullName": "Introduction to Intellectual Property Rights",
+    "color": "#6366f1",
+    "files": [
+      {
+        "name": "HU1006-1 Question Bank — QA (330 MCQs).pdf",
+        "path": "IPR/HU1006-1_IPR_Question_Bank_QA.pdf",
+        "size": "36.2 MB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "HU1006-1 Units 1–3 — 330 MCQs in table format, correct option in bold"
+      },
+      {
+        "name": "HU1006-1 Question Bank with Answers & Brief Solutions.pdf",
+        "path": "IPR/HU1006-1_IPR_Question_Bank_with_Answers.pdf",
+        "size": "742 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "question-paper",
+        "topic": "HU1006-1 Units 1–3 — MCQs with answer key and brief explanations"
+      }
+    ]
+  },
+  {
     "name": "Lab Manuals",
     "fullName": "Lab Manuals & Syllabus",
     "color": "#eab308",

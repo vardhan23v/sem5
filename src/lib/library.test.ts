@@ -15,16 +15,16 @@ import { UNITS } from '../data/units';
 
 describe('library index', () => {
   it('indexes every resource exactly once', () => {
-    expect(library.totalResources).toBe(132);
-    expect(library.totalFiles).toBe(114);
+    expect(library.totalResources).toBe(134);
+    expect(library.totalFiles).toBe(116);
     expect(library.totalImportant).toBe(18);
-    expect(ALL_RESOURCES).toHaveLength(132);
+    expect(ALL_RESOURCES).toHaveLength(134);
 
-    expect(new Set(ALL_RESOURCES.map((resource) => resource.path)).size).toBe(132);
-    expect(new Set(ALL_RESOURCES.map((resource) => resource.id)).size).toBe(132);
+    expect(new Set(ALL_RESOURCES.map((resource) => resource.path)).size).toBe(134);
+    expect(new Set(ALL_RESOURCES.map((resource) => resource.id)).size).toBe(134);
   });
 
-  it('keeps the ten subjects', () => {
+  it('keeps the eleven subjects', () => {
     expect(SUBJECTS.map((subject) => subject.name)).toEqual([
       'CNC',
       'OS',
@@ -34,10 +34,11 @@ describe('library index', () => {
       'SCR',
       'Data Science',
       'UHV',
+      'IPR',
       'Lab Manuals',
       'Exam Guides',
     ]);
-    expect(SUBJECTS).toHaveLength(10);
+    expect(SUBJECTS).toHaveLength(11);
   });
 
   it('derives subject counts from their resources', () => {
@@ -55,13 +56,13 @@ describe('library index', () => {
     expect(UNITS).not.toContain('Unit 4');
 
     expect(UNIT_SUMMARIES.map((summary) => [summary.unit, summary.resourceCount])).toEqual([
-      ['Unit 1', 69],
-      ['Unit 2', 52],
-      ['Unit 3', 30],
+      ['Unit 1', 71],
+      ['Unit 2', 54],
+      ['Unit 3', 32],
       ['Lab Manuals', 5],
     ]);
 
-    expect(UNIT_SUMMARIES.map((summary) => summary.subjectCount)).toEqual([9, 7, 7, 1]);
+    expect(UNIT_SUMMARIES.map((summary) => summary.subjectCount)).toEqual([10, 8, 8, 1]);
   });
 
   it('links unit resources back to their subject', () => {
