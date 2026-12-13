@@ -1168,6 +1168,30 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
     "color": "#ec4899",
     "files": [
       {
+        "name": "UHV — All-in-One Study Material.pdf",
+        "path": "UHV/UHV_Study_Material.pdf",
+        "size": "116 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Complete Units I–III — concept notes, key definitions & diagrams-as-tables, descriptive Q&A and one-line MCQ facts"
+      },
+      {
+        "name": "UHV — Detailed Study Material (Descriptive Q&A).pdf",
+        "path": "UHV/UHV_Detailed_Study_Material.pdf",
+        "size": "385 KB",
+        "units": [
+          "Unit 1",
+          "Unit 2",
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "Detailed descriptive answers — Unit I (25 Q), Unit II (23 Q), Unit III (26 Q) with OR variants + MCQ revision appendix"
+      },
+      {
         "name": "MCQ — Unit 1 Questions.pdf",
         "path": "UHV/MCQ_UHV_1.pdf",
         "size": "46 KB",
