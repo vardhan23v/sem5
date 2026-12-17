@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronRight, Files } from 'lucide-react';
+import { ArrowRight, ChevronRight, Files, Star } from 'lucide-react';
 import {
   ALL_RESOURCES,
   SUBJECTS,
@@ -27,7 +27,15 @@ export const HomePage: React.FC = () => (
         <h1 className={styles.title}>Semester 5</h1>
         <p className={styles.description}>
           Every lecture note, question bank and lab manual for the semester, organised in one
-          place.
+          place.{' '}
+          <a
+            href="https://github.com/vardhan23v/sem5"
+            target="_blank"
+            rel="noreferrer"
+            className="nv-link"
+          >
+            <Star size={14} aria-hidden="true" /> Star the repo on GitHub
+          </a>
         </p>
       </div>
 
