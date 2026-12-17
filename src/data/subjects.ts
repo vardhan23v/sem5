@@ -1028,6 +1028,16 @@ export const RAW_SUBJECTS: SubjectRaw[] = [
         "topic": "Data quick analysis · conditional formatting · charts · tables"
       },
       {
+        "name": "IDS Unit 3 — Handwritten Notes.pdf",
+        "path": "Data Science/IDS UNIT 3.pdf",
+        "size": "11.1 MB",
+        "units": [
+          "Unit 3"
+        ],
+        "kind": "notes",
+        "topic": "R Programming basics · RStudio interface · packages (ggplot2, dplyr) · R commands — handwritten notes"
+      },
+      {
         "name": "Data Science — Master Notes (HTML)",
         "path": "Data Science/data-science-master-notes.html",
         "size": "57 KB",
